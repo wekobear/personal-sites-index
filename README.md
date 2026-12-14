@@ -2,7 +2,7 @@
 
 [作品集复刻](#作品集复刻) · [个人创作展示](#个人创作展示) · [Fork 参考](#fork-参考)
 
-共 7 个仓库。点击截图可放大，点击站名下的链接可打开网页或源码。
+共 6 个仓库。点击截图可放大，点击站名下的链接可打开网页或源码。
 
 ## 作品集复刻
 
@@ -20,7 +20,6 @@
 | 页面截图 | 网站与入口 |
 | --- | --- |
 | [<img src="screenshots/earth-papertrails.webp" width="280" alt="手风琴式纸页在两侧展开，纸屋和运河从书中央立起">](screenshots/earth-papertrails.webp) | **Earth Papertrails · 地球折纸足迹**<br>从木书架上取下一本旅行册，折页里立起纸屋、石桥和运河。米色纸纹、折痕和层叠剪影贯穿整个场景，还可以走进书页探索。<br>[打开折纸旅行册](https://wekobear.github.io/earth-papertrails/) · [源码 · earth-papertrails](https://github.com/wekobear/earth-papertrails) · [看书架首屏](screenshots/earth-papertrails-shelf.webp) |
-| [<img src="screenshots/our-little-planet.webp" width="280" alt="深青色背景中的绿色低多边形星球，白色虚线连接旅行地标">](screenshots/our-little-planet.webp) | **Our Little Planet · 我们走过的这一年**<br>把周年旅行做成一颗低多边形小星球。白色虚线串起草地上的建筑、山丘与绿洲，拉近后可跟着两个人物走到地标，查看对应的旅行回忆。<br>[打开旅行星球](https://wekobear-our-little-planet.netlify.app/) · [源码 · our-little-planet（私有）](https://github.com/wekobear/our-little-planet) · [看地面漫游](screenshots/our-little-planet-walk.webp) |
 
 ## Fork 参考
 
